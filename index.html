@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mafia Global Beta</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Splash screen -->
+  <div id="splash-screen">
+    <img src="assets/logo.png" alt="Mafia Global" id="logo">
+  </div>
+
+  <!-- Main Game -->
+  <div id="game-container" style="display:none;">
+    <div id="login-container">
+      <h1>Mafia Global</h1>
+      <input type="text" id="username" placeholder="Enter Username">
+      <button onclick="login()">Login</button>
+    </div>
+
+    <div id="dashboard" style="display:none;">
+      <h2>Welcome, <span id="player-name"></span></h2>
+      <div>
+        <p>Cash: $<span id="cash">0</span></p>
+        <p>Energy: <span id="energy">100</span></p>
+        <p>Respect: <span id="respect">0</span></p>
+      </div>
+      <button onclick="commitCrime()">Commit Crime</button>
+      <button onclick="shoot()">Shoot</button>
+      <button onclick="bankDeposit()">Deposit Cash</button>
+      <button onclick="buyCredits()">Buy Credits</button>
+
+      <h3>Leaderboard</h3>
+      <ul id="leaderboard"></ul>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
